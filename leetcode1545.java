@@ -1,23 +1,24 @@
-
+import java.util.*;import java.lang.*;
 public class leetcode1545 {
     
     public static void main(String[] args) {
-        String s1="0",s2="011",s3="0111001",s4="0111001100110001";
-        
-        int n=5,k=16;
-        char c='0';
-        if(n==1){
-            c=s1.charAt(k-1);
+        int n=3,k1=1;
+        String s="00011110",str="",s1="0";
+       StringBuilder str1 = new StringBuilder(s);
+        for(int i=2;i<=n;i++){
+            StringBuilder sb1 = new StringBuilder(s1);
+            for(int k=0;k<s.length();k++){
+            if(s.substring(k,k+1).equals("1")){
+                str1.setCharAt(k,'0');}
+            else{
+             str1.setCharAt(k,'1');
+            }
         }
-        if(n==2){
-            c=s2.charAt(k-1);
-        }if(n==3){
-            c=s3.charAt(k-1);
+            /*str=sb1.toString();
+            System.out.println(str);
+            s1 = s1 + "1" + str1.reverse(str);*/
         }
-        if(n>=4){
-            c=s4.charAt(k-1);
-        }
-        System.out.println(c);
+        System.out.println(str1);
     }
     
 }
