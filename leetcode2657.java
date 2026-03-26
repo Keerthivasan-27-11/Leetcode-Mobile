@@ -1,36 +1,23 @@
-import java.util.*;
+
 public class leetcode2657 {
     
     public static void main(String[] args) {
-        int[] A={1,3,};
-        int[] B={3,1,2,4};
-        HashSet<Integer> h=new HashSet<>();
-        int[] res=new int[A.length];
-        if(A.length==1){
-            res[0]=A[0];
-        }
-        else{
+        int[] A = {2,3,1}, B = {3,1,2};
+        int[] res = new int[A.length];
         for(int i=0;i<A.length;i++){
-            int a=0,b=0;
-            for(int j=0;j<A.length;j++){
-                if(A[j]==i){
+            int a =0,b=0;
+            for(int k=0;k<=i;k++){
+            for(int j=0;j<=i;j++){
+                if(A[k]==B[j]){
                     a++;
                 }
-                if(B[j]==i){
-                    b++;
-                }
-            }
-            if(a==1&&b==1){
-                h.add(A[i]);
-            }else{
-                h.add(0);
-            }
-        }int count=0;
-        for(Integer i:h){
-            res[count++]=i;
-        }}
-        for(int i=0;i<A.length;i++){
-        System.out.println(res[i]);}
+            }}
+            res[i]=a;
+        }
+        for(int i=0;i<res.length;i++){
+            System.out.println(res[i]);
+        }
+        System.out.println("Hello,World!");
     }
     
 }
